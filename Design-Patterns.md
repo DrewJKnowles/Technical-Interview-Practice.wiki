@@ -6,5 +6,7 @@ Creational design patterns provide various object creation mechanisms, which inc
 ## 2. Structural
 The structural design pattern explains how to assemble objects and classes into larger structures, while keeping these structures flexible and efficient.
 
+### Proxy
+
 ## 3. Behavioural
 Behavioral design patterns are concerned with algorithms and the assignment of responsibilities between objects.
