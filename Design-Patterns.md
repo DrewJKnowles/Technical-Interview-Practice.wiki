@@ -16,5 +16,12 @@ The structural design pattern explains how to assemble objects and classes into 
 The proxy design patter allows for you to provide a substitute object or placeholder for another object. The proxy control access to the original object, allowing you to perform something either before or after the request get through the original object. 
 
 
+
 ## 3. Behavioural
 Behavioral design patterns are concerned with algorithms and the assignment of responsibilities between objects.
+
+## Strategy Design Pattern
+
+
+## State Design Pattern
+
