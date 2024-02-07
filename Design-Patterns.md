@@ -22,6 +22,27 @@ Behavioral design patterns are concerned with algorithms and the assignment of r
 
 ## Strategy Design Pattern
 
+### Coffee Example
+
+````
+
+class PourOverStrategy {
+
+
+}
+
+
+class ExpressoCoffee {
+
+
+
+}
+
+class PodCoffee {
+
+
+}
+````
 
 ## State Design Pattern
 
