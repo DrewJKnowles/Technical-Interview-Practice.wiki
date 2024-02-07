@@ -1,5 +1,10 @@
 ## There are three kind of software design patterns.
 
+
+What are design patterns? 
+
+Design patterns are solutions or blueprints to commonly problems that occur in software development. 
+
 ## 1. Creational
 Creational design patterns provide various object creation mechanisms, which increase flexibility and reuse of existing code.
 
